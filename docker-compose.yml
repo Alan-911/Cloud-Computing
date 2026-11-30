@@ -23,7 +23,7 @@ x-app-hardening: &app-hardening
 
 services:
   db:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     container_name: items_db
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-app}
